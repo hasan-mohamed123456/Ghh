@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">اختبارك</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_exams">اختباراتي</string>
+    <string name="nav_analytics">التحليلات</string>
+
+    <!-- Library -->
+    <string name="library_title">مكتبة كتبك</string>
+    <string name="library_subtitle">ارفع ملف كتابك أو صورة صفحة وأنشئ اختبارات ذكية بأنماط امتحانية متنوعة</string>
+    <string name="action_upload_file">ملف PDF / نص</string>
+    <string name="action_pick_image">صورة صفحة</string>
+    <string name="action_paste_text">لصق نص</string>
+    <string name="action_create_exam">إنشاء اختبار</string>
+    <string name="empty_library_title">ابدأ برفع أول كتاب أو ملخص</string>
+    <string name="empty_library_body">يدعم التطبيق ملفات PDF والملفات النصية وصور صفحات الكتب وحتى لصق الفصول مباشرة. بعدها يولّد لك أسئلة متنوعة بنمط وزاري عراقي أو توجيهي أردني أو أمريكي وغيرها.</string>
+
+    <!-- Dialogs -->
+    <string name="paste_dialog_title">إضافة نص أو ملخص فصل</string>
+    <string name="paste_title_label">عنوان الكتاب أو الفصل</string>
+    <string name="paste_subject_label">المادة (اختياري)</string>
+    <string name="paste_content_label">الصق النص الدراسي هنا</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+
+    <!-- Generator -->
+    <string name="generator_title">إعداد الاختبار الذكي</string>
+    <string name="generator_style_section">نمط الأسئلة والمنهج</string>
+    <string name="generator_types_section">أنواع الأسئلة المطلوبة</string>
+    <string name="generator_difficulty_section">مستوى الصعوبة</string>
+    <string name="generator_count_section">عدد الأسئلة</string>
+    <string name="generator_language_section">لغة الأسئلة</string>
+    <string name="generator_mode_section">طريقة العرض</string>
+    <string name="generator_instruction_label">أمر أو نطاق محدد (اختياري)</string>
+    <string name="generator_instruction_hint">مثال: الفصل الثاني فقط، ركز على القوانين أو الأسئلة الوزارية المتكررة...</string>
+    <string name="generator_submit_button">توليد الأسئلة بالذكاء الاصطناعي</string>
+    <string name="generator_loading_title">جاري قراءة الكتاب وصياغة الأسئلة…</string>
+    <string name="generator_loading_subtitle">يتم تنسيق الأسئلة وفق النمط المختار وتجهيز الإجابات النموذجية ونقاط التصحيح</string>
+
+    <!-- Exams Tab -->
+    <string name="exams_title">اختباراتي المحفوظة</string>
+    <string name="exams_empty_title">لا توجد اختبارات مولّدة بعد</string>
+    <string name="exams_empty_body">اختر كتاباً من المكتبة واضغط «إنشاء اختبار» لتوليد بنك أسئلة أو اختبار تفاعلي مخصص.</string>
+    <string name="action_start_exam">ابدأ الاختبار</string>
+    <string name="action_study_mode">مراجعة نموذجية</string>
+    <string name="action_share_exam">مشاركة الأسئلة</string>
+
+    <!-- Exam Taking -->
+    <string name="action_previous">السابق</string>
+    <string name="action_next">التالي</string>
+    <string name="action_submit_exam">إنهاء وتصحيح الاختبار</string>
+    <string name="grading_loading_title">جاري تصحيح إجاباتك بذكاء…</string>
+    <string name="grading_loading_subtitle">تقييم الأسئلة الموضوعية والمقالية وتحديث تقرير نقاط القوة والضعف</string>
+    <string name="answer_field_hint">اكتب إجابتك هنا…</string>
+    <string name="fill_blank_hint">اكتب الكلمة أو العبارة الناقصة…</string>
+    <string name="reveal_answer">إظهار الإجابة النموذجية</string>
+    <string name="hide_answer">إخفاء الإجابة</string>
+
+    <!-- Review -->
+    <string name="review_title">نتيجة الاختبار والمراجعة</string>
+    <string name="action_retake">إعادة الاختبار</string>
+    <string name="action_view_analytics">عرض التقرير التحليلي</string>
+    <string name="model_answer_label">الإجابة النموذجية</string>
+    <string name="your_answer_label">إجابتك</string>
+    <string name="ai_feedback_label">ملاحظة المصحّح</string>
+    <string name="key_points_label">نقاط الدرجة الأساسية</string>
+    <string name="explanation_label">التوضيح العلمي</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">التقرير التحليلي للأداء</string>
+    <string name="analytics_empty_title">لم تُكمل أي اختبار بعد</string>
+    <string name="analytics_empty_body">بعد إتمام أول اختبار تفاعلي، ستظهر هنا رسوم تطور مستواك، نقاط قوتك وضعفك حسب المواضيع، ودقتك في كل نوع سؤال ونمط امتحاني.</string>
+    <string name="analytics_strengths_title">نقاط القوة</string>
+    <string name="analytics_weaknesses_title">نقاط الضعف للتركيز عليها</string>
+    <string name="analytics_trend_title">تطور النتائج عبر الاختبارات</string>
+    <string name="analytics_by_type_title">الدقة حسب نوع السؤال</string>
+    <string name="analytics_by_style_title">الأداء حسب نمط الامتحان</string>
+    <string name="analytics_history_title">سجل الاختبارات السابقة</string>
+    <string name="analytics_ai_coach_title">توصية المذاكرة الذكية</string>
+    <string name="analytics_ai_coach_button">تحليل نقاط الضعف واقتراح خطة</string>
+    <string name="analytics_practice_weak_topic">توليد اختبار علاجي</string>
+</resources>
